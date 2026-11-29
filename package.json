@@ -1,0 +1,24 @@
+{
+  "name": "elk_app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkifaBatool/elk_app.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AkifaBatool/elk_app/issues"
+  },
+  "homepage": "https://github.com/AkifaBatool/elk_app#readme",
+  "devDependencies": {
+    "concurrently": "^10.0.7"
+  }
+}
